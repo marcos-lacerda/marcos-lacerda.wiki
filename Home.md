@@ -3,12 +3,6 @@
 Bem-vindo à minha **base de conhecimento pessoal**!  
 Aqui registro aprendizados, referências e decisões técnicas relacionadas aos meus **projetos**, **estudos** e **experiências profissionais**.
 
----
-
-[[_TOC_]]
-
----
-
 ## 🚀 Projetos Principais
 
 - [Agent Trip](./Projetos-Agent-Trip) — Aplicativo completo de planejamento de viagens com foco em design, arquitetura e automação.
@@ -62,6 +56,6 @@ Aqui registro aprendizados, referências e decisões técnicas relacionadas aos 
 
 ---
 
-📌 **Última atualização:** {{DATE}}  
+📌 **Última atualização:** 17/10/2025 
 ✍️ *Autor:* [Marcos Lacerda](https://github.com/marcos-lacerda)  
 🌐 *Base de conhecimento pessoal — mantida e evoluída continuamente.*
