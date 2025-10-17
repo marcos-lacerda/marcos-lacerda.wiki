@@ -5,7 +5,7 @@ Aqui registro aprendizados, referências e decisões técnicas relacionadas aos 
 
 ## 🚀 Projetos Principais
 
-- [Agent Trip](./Projetos-Agent-Trip) — Aplicativo completo de planejamento de viagens com foco em design, arquitetura e automação.
+- [Agent Trip](https://agenttrip.com.br/) — Aplicativo completo de planejamento de viagens com foco em design, arquitetura e automação.
 
 ---
 
@@ -57,5 +57,7 @@ Aqui registro aprendizados, referências e decisões técnicas relacionadas aos 
 ---
 
 📌 **Última atualização:** 17/10/2025 
+
 ✍️ *Autor:* [Marcos Lacerda](https://github.com/marcos-lacerda)  
+
 🌐 *Base de conhecimento pessoal — mantida e evoluída continuamente.*
